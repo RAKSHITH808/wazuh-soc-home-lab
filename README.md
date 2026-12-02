@@ -2,7 +2,7 @@
 
 A single-laptop SIEM lab built to practise SOC analyst work: collecting endpoint telemetry, simulating attacker techniques, and triaging the resulting alerts as true or false positives.
 
-**Author:** <Rakshith G S> | **Date:** December 2026 | **LinkedIn:** <https://www.linkedin.com/in/rakshith-gs-8960242a6>
+**Author:** Rakshith G S | **Date:** December 2026 | **LinkedIn:** <https://www.linkedin.com/in/rakshith-gs-8960242a6>
 
 ---
 
@@ -18,7 +18,7 @@ Build a working Wazuh deployment, feed it Windows endpoint data (including Sysmo
  │ Wazuh agent 4.14.10      │  1514/tcp   │ Ubuntu Server 24.04 LTS VM         │
  │ Sysmon + SwiftOnSecurity │ ──────────► │ Wazuh manager + indexer + dashboard│
  │ config                   │  1515/tcp   │ (all-in-one install)               │
- └──────────────────────────┘ enrollment  │ Static IP 192.168.183.xxx          │
+ └──────────────────────────┘ enrollment  │ Static IP 192.168.183.xx           │
                                           └────────────────────────────────────┘
 ```
 
